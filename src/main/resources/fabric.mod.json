@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "xpbottletweak",
+  "version": "1.0.0",
+  "name": "XP Bottle Tweak",
+  "environment": "client",
+  "mixins": ["xpbottletweak.mixins.json"],
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11" }
+}
